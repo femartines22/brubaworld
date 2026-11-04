@@ -44,12 +44,19 @@ export default function Hero() {
           </p>
 
           {/* CTAs */}
-          <div className="flex flex-col sm:flex-row gap-3">
+          <div className="flex flex-col sm:flex-row flex-wrap gap-3">
             <a
               href="#roteiros"
               className="inline-flex items-center justify-center gap-2 bg-rosa text-white font-jakarta font-semibold text-base px-8 py-4 rounded-full hover:bg-rosaDeep transition-colors duration-200"
             >
               quero meu roteiro →
+            </a>
+            {/* Leva para a seção QuizDestino, logo abaixo das abas */}
+            <a
+              href="#quiz"
+              className="inline-flex items-center justify-center gap-2 bg-manteigaClara text-grafite font-jakarta font-semibold text-base px-8 py-4 rounded-full hover:brightness-95 transition-all duration-200"
+            >
+              fazer meu quiz ✦
             </a>
             <a
               href="#sobre"
