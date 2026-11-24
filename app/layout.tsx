@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Instrument_Serif, Inter, Syne } from "next/font/google";
 import "./globals.css";
 import CapturaIndicacao from "@/components/CapturaIndicacao";
+import BotaoWhatsApp from "@/components/BotaoWhatsApp";
 
 // Syne continua carregada porque as páginas internas de roteiro ainda a usam.
 // O redesign editorial vale só para a Home.
@@ -89,6 +90,7 @@ export default function RootLayout({
       <body className="antialiased font-jakarta bg-creme text-grafite">
         <CapturaIndicacao />
         {children}
+        <BotaoWhatsApp />
       </body>
     </html>
   );

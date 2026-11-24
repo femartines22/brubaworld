@@ -13,10 +13,10 @@ export default function Navbar() {
   }, []);
 
   const links = [
-    { label: "Sobre", href: "#sobre" },
-    { label: "Pra onde ir?", href: "#quiz" },
-    { label: "Roteiros", href: "#roteiros" },
-    { label: "Avaliações", href: "#avaliacoes" },
+    { label: "Sobre", href: "/#sobre" },
+    { label: "Pra onde ir?", href: "/#quiz" },
+    { label: "Roteiros", href: "/#roteiros" },
+    { label: "Avaliações", href: "/#avaliacoes" },
   ];
 
   return (
@@ -30,7 +30,7 @@ export default function Navbar() {
       <nav className="max-w-6xl mx-auto px-5 md:px-10 flex items-center justify-between h-16 md:h-20">
         {/* Logo */}
         <a
-          href="#"
+          href="/"
           className="font-display font-bold text-xl tracking-tight text-grafite hover:text-rosaDeep transition-colors"
         >
           bruba<span className="font-script italic text-rosa">world</span>
@@ -52,7 +52,7 @@ export default function Navbar() {
 
         {/* CTA */}
         <a
-          href="#como-viajar"
+          href="/#como-viajar"
           className="hidden md:inline-flex items-center gap-2 bg-rosa text-white font-jakarta font-semibold text-sm px-5 py-2.5 rounded-full hover:bg-rosaDeep transition-colors"
         >
           quero meu roteiro →
@@ -97,7 +97,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="#como-viajar"
+              href="/#como-viajar"
               className="inline-flex items-center gap-2 bg-rosa text-white font-jakarta font-semibold text-sm px-5 py-2.5 rounded-full hover:bg-rosaDeep transition-colors mt-2"
               onClick={() => setMenuOpen(false)}
             >

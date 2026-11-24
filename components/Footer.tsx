@@ -35,7 +35,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Logo */}
           <a
-            href="#"
+            href="/"
             className="font-display font-bold text-2xl text-grafite hover:text-rosaDeep transition-colors"
           >
             bruba<span className="font-script italic text-rosa">world</span>
@@ -56,6 +56,14 @@ export default function Footer() {
               </a>
             ))}
           </div>
+
+          {/* Links do site */}
+          <a
+            href="/parcerias"
+            className="font-jakarta font-medium text-sm text-cinza hover:text-rosaDeep transition-colors"
+          >
+            Parcerias
+          </a>
 
           {/* Copyright */}
           <p className="font-jakarta text-cinzaClaro text-sm text-center">
